@@ -1,6 +1,6 @@
 # 📊 Relatório de Performance automatizado
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU-USUARIO/relatorio-performance-automatizado/blob/main/Relatorio_Performance.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Marcia-Batista/relatorio-performance-automatizado/blob/main/Relatorio_Performance.ipynb)
 ![Python](https://img.shields.io/badge/Python-3-blue)
 ![pandas](https://img.shields.io/badge/pandas-dados-150458)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-notebook-F9AB00)
