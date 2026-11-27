@@ -123,4 +123,4 @@ python relatorio_performance.py
 
 ---
 
-Feito por **Gabriela** · Projeto de automação desenvolvido no trabalho e adaptado com dados fictícios para portfólio.
+Feito por **Márcia Batista** · Projeto de automação desenvolvido no trabalho e adaptado com dados fictícios para portfólio.
